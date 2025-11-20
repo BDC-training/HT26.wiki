@@ -271,7 +271,7 @@ ILLUMINACLIP:TruSeq3-PE.fa:2:30:10:2:True
 </details><br>-->
 
 ***
-### Home: [BIO512: Bioinformatics for RNA and protein analysis](https://github.com/BDC-training/HT25/wiki)
+### Home: [BIO512: Bioinformatics for RNA and protein analysis](https://github.com/BDC-training/HT26/wiki)
 ***
 
 
