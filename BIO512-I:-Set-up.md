@@ -133,7 +133,7 @@ This step doesn't take long for a small genome, however for human genome it will
 
 
 ***
-### Home: [BIO512: Bioinformatics for RNA and protein analysis](https://github.com/BDC-training/HT25/wiki)
+### Home: [BIO512: Bioinformatics for RNA and protein analysis](https://github.com/BDC-training/HT26/wiki)
 ***
 
 
