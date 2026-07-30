@@ -1,4 +1,4 @@
-_Course: HT25 Next Generation Sequencing data analysis with clinical applications (BMA231)_
+_Course: HT26 Next Generation Sequencing data analysis with clinical applications (BMA231)_
 <hr>
 
 The aim of this practical is to get you started using ``Galaxy``, an open source, web-based platform for data intensive biomedical research.
@@ -301,7 +301,7 @@ Look for the following sequences:
 ### Well done! Now you should be able to use Galaxy for future exercises!
 
 ***
-### Home: [Next Generation Sequencing data analysis with clinical applications](https://github.com/BDC-training/HT25/wiki)
+### Home: [Next Generation Sequencing data analysis with clinical applications](https://github.com/BDC-training/HT26/wiki)
 ***
 
 
