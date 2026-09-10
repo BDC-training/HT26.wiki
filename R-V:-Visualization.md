@@ -1,4 +1,4 @@
-_Course: VT26 R programming (SC00035)_
+_Course: HT26 R programming (SC00035)_
 <hr>
 
 # ggplot basics
@@ -477,7 +477,7 @@ so far.
 
 
 ***
-### Home: [R programming](https://github.com/BDC-training/VT26/blob/main/README.md) 
+### Home: [R programming](https://github.com/BDC-training/HT26/blob/main/README.md) 
 ***
 
 _Developed by Maria Nethander, 2019. Modified by Malin Östensson, 2020. Modified by Björn Andersson and Jari Martikainen, 2024_
