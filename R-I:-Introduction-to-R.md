@@ -306,7 +306,7 @@ _Course: HT26 R programming (SC00035)_
 
 
 ***
-### Home: [R programming](https://github.com/BDC-training/VT26/blob/main/README.md) 
+### Home: [R programming](https://github.com/BDC-training/HT26/blob/main/README.md) 
 ***
 
 _Developed by Maria Nethander, 2017_, 
