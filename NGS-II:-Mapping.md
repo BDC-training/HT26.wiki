@@ -30,10 +30,11 @@ Load the following modules, using ``module load``:
 bwa-mem2
 samtools/1.17
 bowtie2/2.5.1
-tophat/2.1.1
+hisat2/2.2.1 
 star/2.7.10
 picard/3.0.0
 multiqc/1.14
+
 ```
 
 ## Aligners comparison
@@ -98,22 +99,21 @@ Bowtie is an ultrafast and memory-efficient tool for aligning sequencing reads t
 
 Now let's map the RNA data.
 
-### [Tophat](http://ccb.jhu.edu/software/tophat/index.shtml)
+### [HISAT2](https://daehwankimlab.github.io/hisat2/manual/)
 
-Tophat is a fast splice junction mapper for RNA-Seq reads, that uses Bowtie as a read aligner, then analyzes the mapping results to identify splice junctions between exons. 
+HISAT2 is a fast and sensitive next-generation sequencing aligner for both DNA and RNA. It uses Hierarchical Graph FM index (HGFM)  and the indexes along with alignment strategies enable fast and sensitive alignment. Here we use HISAT2 to align RNASeq data. 
 
-Here we don't need to create the genome index, since it uses Bowtie2, and we have already created it. 
+* Go to your `db` directory
+* Create the index for our reference by using ``hisat2-build``
 
-* Run ``tophat2`` using the GTF file with known transcripts: ``genes.chr21.gtf``
-* Have a look at the newly created files.
+* Go to your `Mapped` directory
+* Run ``hisat2`` to map the reads
 
-Before calculating any statistics, there is an extra step when using ``picard``, and that is to add some metadata to the alignment (``AddOrReplaceReadGroups``). Nowadays more tools are requiring this annotation to assure correct merging, processing and splitting of the data. So it is a good practice to have your data correctly annotated.
-
-* Run `java -jar /apps/bio/software/picard/3.0.0/picard.jar AddOrReplaceReadGroups -h`, to display the list of arguments required
-* Add `-SO ` and `--CREATE_INDEX` to your command line
+* Use ``samtools`` again to ``sort`` and ``index`` your alignment
+* Generate ``flagstat`` and ``idxstats`` statistics, saving the output files with extension ``.flagstat`` and ``.idxstats``, respectively
 
 
-Now that you have an annotated BAM file that has been sorted and indexed, use ``CollectAlignmentSummaryMetrics`` and ``BamIndexStats`` to collect some metrics.
+Now that you have an annotated BAM file that has been sorted and indexed, use ``CollectAlignmentSummaryMetrics`` and ``BamIndexStats`` to collect some metrics using PICARD.
 
 
 ### [STAR](https://github.com/alexdobin/STAR)
