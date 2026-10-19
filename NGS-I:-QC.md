@@ -102,9 +102,10 @@ To run ``fastq_screen`` we need to determine which aligner will be used as well 
   
      1. [Ensembl](https://protists.ensembl.org/index.html) is a huge source for genomic data (among others)
 
-     1. Find your way to the Leishmania infantum webpage in Ensembl
+     1. [Find your way to the Leishmania  in Ensembl](https://ftp.ebi.ac.uk/ensemblgenomes/pub/current/protists/fasta/)
 
-     1. Download ``Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa.gz`` which contains all chromosomes for this protist. Use ``wget webaddress``
+     1. Download ``Leishmania*.dna.toplevel.fa.gz`` which contains all chromosomes for this protist. Use ``wget webaddress``
+Leishmania*F.dna.toplevel.fa.gz
 
      1. Uncompress using ``gunzip``
 
