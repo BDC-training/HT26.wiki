@@ -137,7 +137,7 @@ Now that we have all the data needed, we need to tell ``fastq_screen`` where it 
       * Uncomment the line
    * Add a new line for Leishmania so it looks like: 
 
-  ``DATABASE<tab>Leishmania<tab>/your_home_directory/path_to/Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa``
+  ``DATABASE<tab>Leishmania<tab>/your_home_directory/path_to/Leishmania*.dna.toplevel.fa``
 
 * Go to your home directory
 * Create a directory called ``FastQScreen``
