@@ -54,7 +54,7 @@ report.
 * Create a soft link to the samples you will be analyzing in this directory. The data is under ``/home/courses/NGS/QC/Fastq``. Soft links are a special type of files that serve as a reference to another file or directory, this will avoid having several copies of the same data, saving space. Just have in mind that some programs do not work with soft links:
 
 ```
-ln -s file1 link1
+ln -s <path to fastq files> <path to your loaction>
 ```
 
 * Create a directory called ``FastQC``
