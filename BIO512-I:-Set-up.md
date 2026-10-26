@@ -98,15 +98,15 @@ To practice how you would prepare a database to be used by mapping algorithms, w
 
 >Q. Besides Ensembl, from where could you download the _Leishmania infantum_ genome?
 
-* Go to [EnsemblProtists](https://protists.ensembl.org/index.html), a browser for protist genomes like _Leishmania_.
+* Go to [EnsemblProtists](https://jun2026-protists.ensembl.org/Leishmania_infantum_gca_900500625/Info/Index), a browser for protist genomes like _Leishmania_.
 
-* Click on the ``Downloads`` tab at the top of the page.
+* Click on the ``[Download DNA sequence] (FASTA)``.
 
-In the table locate _Leishmania infantum_ and click on ``FASTA`` under ``DNA(FASTA)``, as we want the entire genome. You will be redirected to the ftp site of Ensembl. 
+In the list locate _Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa.gz_ as we want the entire genome. 
 
-* Copy the link to the [Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa.gz](https://ftp.ebi.ac.uk/ensemblgenomes/pub/release-60/protists/fasta/protists_euglenozoa1_collection/leishmania_infantum_gca_900500625/dna/Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa.gz) and use ``wget`` to download the genome.
+* Copy the link to the file and use ``wget`` to download the genome.
 
-* Unzip the file and load this module:
+* Unzip the file and then load this module:
 
 ```
 STAR/2.7.11b-GCC-13.3.0
