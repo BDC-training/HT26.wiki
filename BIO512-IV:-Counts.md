@@ -29,20 +29,29 @@ igv.sh &
   * Set the ``Max`` to 300. 
 * Do the same for the **Infected** sample
 
+
+<!--
 >Q. Based on the coverage, is this gene up- or down-regulated?
+-->
 
 * Color the **Normal** alignment by strand
   * Right click in the **Normal** alignment
   * Select ``Color alignments by``
   * Click on ``read strand``
 
+
+<!--
 >Q. What does this coloring scheme show?
- 
+ -->
+
+
 * Color the **Infected** alignment by first of pair strand
   * Right click in the **Infected** alignment 
   * Select ``Color alignments by``
   * Click on  ``first of pair strand`` 
 
+
+<!--
 >Q. Based on this coloring scheme, what type of library do we have? unsranded, stranded or reverse stranded. Why?
 
 >Q. What are the benefits of using a “splice-junction-aware” aligner such as STAR? 
@@ -51,11 +60,16 @@ igv.sh &
 
 >Q. Could the aforementioned genes be related to infection?
 
+-->
+
 ## Gene quantification (featureCounts)
 
 Counting reads that map to a gene may sound trivial. [HTseq-count](http://htseq.readthedocs.io/en/master/count.html), a python package that help us to process data from high-throughput sequencing assays, has a nice [figure](https://htseq.readthedocs.io/en/master/_images/count_modes.png) illustrating different cases. 
 
+
+<!--
 >Q. Would you prefer any of the 3 modes (union, intersection_strict, intersection_nonempty) as counting strategy? Why?
+-->
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -96,7 +110,10 @@ $fcDir/featureCounts -p                        \ # indicative that we are using 
      BAM-FILE_1 BAM-FILE-2 BAM-FILE-3 ...      \ # alignment files 
 ```
 
+
+<!--
 >Q. Why are we using ``reverse`` as strand-specific assay?
+-->
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -128,8 +145,9 @@ ENSG00000111181 60      174     348     503     162     313     135     260
 
 ```
 
+<!--
 >Q. Can you identify any DE gene? 
-
+-->
 
 The table you created will be the input for the differential expression analysis. Remember that this table is just for chr12, the real table would contain all genes in the human genome.
 
@@ -152,7 +170,10 @@ you should never compare raw counts.
 There are different methods to quantify genes, and there has been a lot of debate as to which is the best one.
 [Here](http://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/) you can find an attempt to clarify some terms.
 
+
+<!--
 >Q. In your opinion, which is the best counting method? RPKM, FKPM, TPM? Why?
+-->
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
