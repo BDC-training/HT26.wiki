@@ -96,9 +96,9 @@ It depends on what we want to quantify
 
 
 # input
-gtf=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db/genes_chr12.gtf
+gtf=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db/genes_chr12.gtf
 
-fcDir=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/programs/
+fcDir=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/programs/
 
 # mapping trimmed reads with default parameters for one sample
 $fcDir/featureCounts -p                        \ # indicative that we are using paired-end data
@@ -188,4 +188,4 @@ And it is the one that big databases are using as standard measurement
 ***
 
 
-_Developed by Marcela Dávila, 2021. Updated by Marcela Dávila, 2023,2025._
+_Developed by Marcela Dávila, 2021. Updated by Marcela Dávila, 2023,2025,2026._
