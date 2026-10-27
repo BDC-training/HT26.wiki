@@ -239,15 +239,39 @@ Above we compared the two types of supplements. Here we will instead compare the
 
 ## Two-way ANOVA
 
-3. Now add the `supp` variable to the model in the ANOVA to make it a 2-way ANOVA. **_What do you observe now?_**
+We want to investigate whether tooth length is associated with supplement type, dose, and whether the effect of supplement type differs between dose levels.
+
+3A. Fit a two-way ANOVA model including the main effects of supplement type and dose.
+
+3B.Fit a second model that also includes the interaction between supplement type and dose.
+
+3C. Compare the two models.
+
+3D. Visualize the interaction using interaction.plot().
+
+**Questions:**
+
+- What is the difference between the two models?
+- Is there evidence that the effect of supplement type differs between dose levels?
+- Which model would you choose, and why?
+
+<!--3. Now add the `supp` variable to the model in the ANOVA to make it a 2-way ANOVA. **_What do you observe now?_**
+-->
 
 <details>
   <summary>Solution</summary>
   
   
   ```R
-  aov(len ~ factor(dose) + supp, data = my_data) %>%
-  summary
+  # Additive model (main effects only)
+  m1 <- aov(len ~ factor(dose) + supp, data = my_data)
+
+  # Model including interaction
+  m2 <- aov(len ~ factor(dose) * supp, data = my_data)
+  
+  summary(m1)
+  summary(m2)
+  anova(m1, m2)
   ```
 </details>
 
