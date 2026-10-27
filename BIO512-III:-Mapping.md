@@ -190,21 +190,23 @@ Once you get the results (all of them), run ``multiqc`` using these flags:
 
 * Open ``multiqc_report_Aligned_data.html`` in your web browser
 
+
+<!--
 >Q. Is the percentage of mapped reads enough to continue the downstream analysis? 
 
 >Q. Which genome feature has the most reads, does that correlate with the type of sequencing we have? 
 
 >Q. Is it a stranded library? 
 
-<!--* Open ``rnaseq.geneBodyCoverage.curves.png`` in your web browser-->
+* Open ``rnaseq.geneBodyCoverage.curves.png`` in your web browser
 
 >Q. Do you think we have a problem with degradation? 
 
-
+-->
 
 ***
 ### Home: [BIO512: Bioinformatics for RNA and protein analysis](https://github.com/BDC-training/HT26/wiki)
 ***
 
 
-_Developed by Marcela Dávila, 2021. Updated by Marcela Dávila, 2023,2025._
+_Developed by Marcela Dávila, 2021. Updated by Marcela Dávila, 2023,2025,2026._
