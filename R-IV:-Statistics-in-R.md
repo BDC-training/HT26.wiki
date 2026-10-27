@@ -197,7 +197,12 @@ Here we will demonstrate how to conduct a power calculation for a two-sample t-t
 
 # ANOVA
 
-Here we continue with the same dataset as in the previous part. Above we compared the two types of supplements. Here we will instead compare the length of odontoblasts between the three different doses (0.5, 1.0 and 2.0 mg/d). Which dose has the highest effect on the growth of odontoblasts?
+The ToothGrowth dataset contains two explanatory variables: supplement type (supp) and dose (dose).
+
+We want to investigate whether tooth length is associated with supplement type, dose, and their possible interaction.
+
+First we consider the variable `dose`.
+Above we compared the two types of supplements. Here we will instead compare the length of odontoblasts between the three different doses (0.5, 1.0 and 2.0 mg/d). Which dose has the highest effect on the growth of odontoblasts?
 
 1. Make a boxplot of the variable `len` in the dataframe `my_data`, use the variable `dose` as grouping variable.
 
@@ -242,6 +247,12 @@ Here we continue with the same dataset as in the previous part. Above we compare
   summary
   ```
 </details>
+
+**Interpret the results:**
+
+- Is there evidence of an effect of supplement type?
+- Is there evidence of an effect of dose?
+- Is there evidence that the effect of supplement type differs between dose levels?
 
 ## Post ANOVA
 
