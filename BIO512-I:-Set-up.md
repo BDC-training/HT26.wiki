@@ -57,11 +57,10 @@ ssh  [your_username]@vera2.c3se.chalmers.se
 
 * Create a directory named ``fastq`` and enter the directory.
 
-* Copy the files that are at ``/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/Marcela/fastq/
-``. 
+* Copy the files that are at ``/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/fastq/``. 
 
 ```
-cp /cephyr/NOBACKUP/groups/n2bin_gu/BIO512/Marcela/fastq/*.fastq.gz .
+cp /cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/fastq/*.fastq.gz .
 ```
 
 
@@ -94,7 +93,7 @@ For each sample identify if it is a ``Normal`` or ``Infected`` sample, and the n
 	
 ## The database
 
-Our samples are from human origin, therefore we will be mapping our ``fastq`` files towards the human genome. Once again, to avoid several copies of the human genome, the database is already prepared and it is found at ``/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db``, you will use it for the mapping.
+Our samples are from human origin, therefore we will be mapping our ``fastq`` files towards the human genome. Once again, to avoid several copies of the human genome, the database is already prepared and it is found at ``/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db``, you will use it for the mapping.
 
 To practice how you would prepare a database to be used by mapping algorithms, we will use the _Leishmania infantum_ genome.
 
