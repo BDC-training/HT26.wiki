@@ -68,13 +68,16 @@ Some statistical tests assumes that the data is normally distributed i.e. t-test
   
   
   ```R
-  shapiro.test(my_data$len)
   # Examine normality within each group
   by(data$len, data$supp, shapiro.test)
 
 
-  # p-value = 0.1091 which is above the significance level of 0.05 and therefore one can assume that the data follows a normal distribution.
   ```
+  
+  A non-significant Shapiro–Wilk test (p > 0.05) indicates that we do not have sufficient evidence to reject the assumption of normality. However, this does not prove that the data are normally distributed.
+
+  The result should be considered together with visual inspection of the data (e.g., Q-Q plots), sample size and potential outliers.
+
 </details>
 
 
