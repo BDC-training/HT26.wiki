@@ -21,9 +21,9 @@ The index of the genome was already created using the following code - **DO NOT 
 ```bash
 # generating genome indexes with basic options
 STAR --runMode genomeGenerate                                                                           \ # to run the genome indices generation job
-    --genomeDir /cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db                   \ # directory where the genome is stored
-    --genomeFastaFiles /cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db/chr12.fa   \ # genome reference sequence
-    --sjdbGTFfile /cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db/genes_chr12.gtf \ # transcript annotation in GTF format
+    --genomeDir /cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db                   \ # directory where the genome is stored
+    --genomeFastaFiles /cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db/chr12.fa   \ # genome reference sequence
+    --sjdbGTFfile /cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db/genes_chr12.gtf \ # transcript annotation in GTF format
 ```
 
 * Create a directory named ``mapping`` 
@@ -43,8 +43,8 @@ STAR --runMode genomeGenerate                                                   
 
 # input
 file=$1
-Genes=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db/genes_chr12.gtf
-dirIndex=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db/
+Genes=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db/genes_chr12.gtf
+dirIndex=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db/
 dirTrim=../trimmed
 
 # modules
@@ -111,7 +111,7 @@ We can use also a loop:
 #SBATCH --error=/cephyr/users/[your username]/Vera/logs/geneBody_%j.err  
 
 # input
-refGene=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db/GRCh37_Ensembl_gene_12_1000.bed
+refGene=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db/GRCh37_Ensembl_gene_12_1000.bed
 
 # modules
 module load RSeQC
@@ -156,7 +156,7 @@ for interacting with high-throughput sequencing data, to generate overall statis
 
 # input
 BAM_FILE=$1
-refGene=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512/practicals/RNASeq_analysis/db/GRCh37_Ensembl_gene_12.bed
+refGene=/cephyr/NOBACKUP/groups/n2bin_gu/BIO512-2026/Marcela/db/GRCh37_Ensembl_gene_12.bed
 
 # modules
 module load SAMtools
