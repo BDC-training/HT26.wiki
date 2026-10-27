@@ -12,34 +12,54 @@ growth) in 60 guinea pigs. Each animal received one of three dose levels
 of vitamin C (0.5, 1, and 2 mg/day) by one of two delivery methods,
 orange juice or ascorbic acid (a form of vitamin C and coded as VC)._
 
-1. Start by assigning the object `ToothGrowth` to a new variable called
-`my_data`
+We first restrict the analysis to one dose level to compare supplement types under similar conditions.
+
+1. We create a filtered dataset with dose==1. Start by assigning the filtered object to a new variable called `data`
 
 <details>
   <summary>Solution</summary>
   
   
   ```R
-  my_data <- ToothGrowth
+  data <- subset(ToothGrowth, dose == 1)
   ```
 </details>
 
 ## Examine the data
 
-2. Some statistical tests assumes that the data is normally distributed i.e. t-test and the ANOVA test. To check this visually you can create a histogram and/or a qqplot. First, create a histogram of the length variable `len` in the data frame `my_data` to check if the data follows the [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution) or not. Another way to check if the data is normally distributed is to use the `qqnorm` function by comparing the variable `len` with a normal distribution. HINT: Use the functions `qqnorm` followed by `qqline` on the variable `my_data$len`
+Using the ToothGrowth dataset, investigate whether tooth length differs between the two supplement groups (supp).
+
+### Visualize Data
+
+We are going to compare the length of odontoblasts in guinea pigs which had their vitamin C delivered by orange juice (OJ) to those which had their vitamin C from ascorbic acid (VC). That is, we want to see if the variable `my_data$len` depends on the variable `data$supp`. We can write the relation as an R formula: `data$len ~ data$supp`.
+
+**Visualize the distribution of tooth length (len) within each supplement group.**
+
+2. Using the formula above and the `boxplot()` function, create a boxplot of the length variable `data$len` split into groups according to the supplement type `data$supp`
 
 <details>
   <summary>Solution</summary>
   
   
   ```R
-  hist(my_data$len)
-  qqnorm(my_data$len)
-  qqline(my_data$len)
+  boxplot(data$len ~ data$supp)
   ```
 </details>
 
-## Check normality
+
+
+
+**Assess whether the assumptions for an independent two-sample t-test are reasonable. Consider the distribution within groups, potential outliers and the variability between groups.**
+
+### Check normality
+
+Some statistical tests assumes that the data is normally distributed i.e. t-test and the ANOVA test. To check this visually you can create a histogram and/or a qqplot. First, create a histogram of the length variable `len` in the data frame `data` to check if the data follows the [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution) or not. Another way to check if the data is normally distributed is to use the `qqnorm` function by comparing the variable `len` with a normal distribution. HINT: Use the functions `qqnorm` followed by `qqline` on the variable `data$len`
+
+**Questions to consider:**
+
+- Why is it important to examine the groups separately rather than testing normality across the entire dataset?
+- Does a significant Shapiro–Wilk test automatically mean that a t-test is inappropriate?
+- What other factors should influence your choice of statistical test?
 
 3. We can test the normality assumption using a statistical test. Now use the `shapiro.test()` function to test if the variable `my_data$len` is normally distributed. The test rejects the null hypothesis of normality when the p-value is less than or equal to the significance level of 0.05. **_Is it suitable to assume normal distribution when you analyze this dataset?_**
 
@@ -49,25 +69,45 @@ orange juice or ascorbic acid (a form of vitamin C and coded as VC)._
   
   ```R
   shapiro.test(my_data$len)
+  # Examine normality within each group
+  by(data$len, data$supp, shapiro.test)
+
 
   # p-value = 0.1091 which is above the significance level of 0.05 and therefore one can assume that the data follows a normal distribution.
   ```
 </details>
 
-## Visualize Data
 
-We are going to compare the length of odontoblasts in guinea pigs which had their vitamin C delivered by orange juice (OJ) to those which had their vitamin C from ascorbic acid (VC). That is, we want to see if the variable `my_data$len` depends on the variable `my_data$supp`. We can write the relation as an R formula: `my_data$len ~ my_data$supp`.
 
-4. Using the formula above and the `boxplot()` function, create a boxplot of the length variable `my_data$len` split into groups according to the supplement type `my_data$supp`
+3. Use a Q-Q plot and, optionally, the Shapiro–Wilk test to investigate normality.
+
 
 <details>
   <summary>Solution</summary>
   
   
   ```R
-  boxplot(my_data$len ~ my_data$supp)
+  # Q-Q plots for each group
+  hist(data$len)
+  
+  par(mfrow = c(1, 2))
+
+  for (group in levels(data$supp)) {
+    qqnorm(data$len[data$supp == group], main = group)
+    qqline(data$len[data$supp == group])
+  }
   ```
 </details>
+
+4. Perform an appropriate statistical test to compare the groups.
+
+Interpret the results, including the estimated difference, confidence interval and p-value where applicable.
+
+
+
+
+
+
 
 ## Two sample test
 
