@@ -74,9 +74,9 @@ Some statistical tests assumes that the data is normally distributed i.e. t-test
 
   ```
   
-  A non-significant Shapiro–Wilk test (p > 0.05) indicates that we do not have sufficient evidence to reject the assumption of normality. However, this does not prove that the data are normally distributed.
+  A p-value > 0.05 indicates that we do not have sufficient evidence to conclude that the data deviate from a normal distribution.
 
-  The result should be considered together with visual inspection of the data (e.g., Q-Q plots), sample size and potential outliers.
+  However, this does not prove normality. We should also examine Q-Q plots and consider potential outliers.
 
 </details>
 
