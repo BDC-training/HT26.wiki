@@ -113,15 +113,15 @@ Interpret the results, including the estimated difference, confidence interval a
 
 5. Based on the result of your previous check of normality choose to make either a t-test or a wilcoxon test. Test if the mean length of odontoblasts are equal for both supplements OJ and VC.
 
-   Hint: You can use the formula `my_data$len ~ my_data$supp` within the test function.
+   Hint: You can use the formula `data$len ~ data$supp` within the test function.
 
 <details>
   <summary>Solution</summary>
   
   
   ```R
-  t.test(my_data$len ~ my_data$supp)
-  # p-value = 0.06063, hence the difference in means is not statistically significant (at the significance level 0.05)
+  t.test(data$len ~ data$supp)
+  
   ```
 </details>
 
