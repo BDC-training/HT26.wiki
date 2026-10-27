@@ -14,12 +14,12 @@ _Course: HT26 Bioinformatic for RNA and protein analysis (BIO512)_
 ## The Data
 
 Leishmaniasis, is a disease caused by protozoan parasites of the genus Leishmania and spread by the bite of certain types of sandflies. [Manuela S. L. Nascimento and others (2016)](https://academic.oup.com/jid/article/214/11/1647/2518857?login=true) investigated signature genes in human during this infection using RNAseq. 
-
+<!--
 Once you have read the article, 
 
 >Q. In which database is the data deposited? What is the accession number? _Hint: focus on the ``RNA Sequencing`` method part_
 
-<!--
+
 ArrayExpress database (available at: http://www.ebi.ac.uk/arrayexpress; accession number E-MTAB-4902).
 --> 
 
@@ -29,9 +29,10 @@ ArrayExpress database (available at: http://www.ebi.ac.uk/arrayexpress; accessio
 
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_1.png" width="70%">
 
->Q. How many samples were sequenced?
 
 <!--
+>Q. How many samples were sequenced?
+
 8
 -->
 
@@ -41,7 +42,10 @@ To download the sequences click on ``Study (1)`` and then ``ERP016409``. At the 
 
 * Click ``Yes`` and inspect the file.
 
+
+<!--
 >Q. Why are there twice as many files as samples?
+-->
 
 In a normal situation you would use this file to download your data to the server. However, in our case the data has already been downloaded and trimmed to only contain reads mapping towards chr12.
 
@@ -96,7 +100,10 @@ To practice how you would prepare a database to be used by mapping algorithms, w
 
 * Create a directory named ``db`` and enter the directory.
 
+
+<!--
 >Q. Besides Ensembl, from where could you download the _Leishmania infantum_ genome?
+-->
 
 * Go to [EnsemblProtists](https://jun2026-protists.ensembl.org/Leishmania_infantum_gca_900500625/Info/Index), a browser for protist genomes like _Leishmania_.
 
@@ -124,9 +131,10 @@ STAR/2.7.11b-GCC-13.3.0
 
 <!--
 hisat2-build Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa  Leishmania_infantum_gca_900500625.LINF.dna.toplevel
--->
->Q. How many files were created? what are they for?
 
+
+>Q. How many files were created? what are they for?
+-->
 This step doesn't take long for a small genome, however for human genome it will take a while. The good thing is that we do this step only once!
 
 
@@ -141,4 +149,4 @@ This step doesn't take long for a small genome, however for human genome it will
 
 
 
-_Developed by Marcela Dávila, 2021. Updated by Marcela Dávila, 2023,2025._
+_Developed by Marcela Dávila, 2021. Updated by Marcela Dávila, 2023,2025,2026._
