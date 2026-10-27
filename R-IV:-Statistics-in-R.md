@@ -668,4 +668,4 @@ Kaplan Meier is a non-parametric method that is limited to study one factor vari
 ### Home: [R programming](https://github.com/BDC-training/HT26/blob/main/README.md) 
 ***
 
-_Developed by Malin Östensson, 2017. Modified by Maria Nethander, 2018_. Modified by Björn Andersson and Jari Martikainen, 2024.
+_Developed by Malin Östensson, 2017. Modified by Maria Nethander, 2018. Modified by Björn Andersson and Jari Martikainen, 2024. Modified by Malin Östensson 2026._
