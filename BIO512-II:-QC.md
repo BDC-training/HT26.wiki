@@ -63,8 +63,10 @@ sbatch qc.sh fastq/ERR1523942_12_1.fastq.gz
 
 * Look at the queue. _Hint: use ``squeue -u [username]``_
 
->Q. Is your job running? or is it waiting to be processed?
 
+<!--
+>Q. Is your job running? or is it waiting to be processed?
+-->
 
 * Analyze all samples
 
@@ -107,52 +109,53 @@ firefox /name/of/your/multiqc_report.html &
 ```
 </details>
 
->Q. How many reads do we have per sample? Do you think it is enough to do a differencial expression (DE) analysis?
 
 <!--
+>Q. How many reads do we have per sample? Do you think it is enough to do a differencial expression (DE) analysis?
+
+
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_3.png" width="50%"></p>
--->
 
 >Q. As you can see, the % of duplicates is quite high. Is this normal or could it cause any problems in the downstream analysis?
 
-<!--
+
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_4.png" width="50%"></p>
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_4_a.png" width="50%"></p>
--->
+
 
 >Q. Looking at the Sequence Quality Histograms. What can you conclude about the quality?
 
-<!--
+
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_5.png" width="50%"></p>
--->
+
 
 >Q. All samples failed the Per Base Sequence Content, why? Can this have a negative impact on the analysis of our data?
 
-<!--
+
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_6.png" width="50%"></p>
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_7.png" width="50%"></p>
--->
+
 
 >Q. In the Sequence Length Distribution it is shown that there are different lengths of sequences. What could be an explanation for this?
 
-<!--
+
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_9.png" width="50%"></p>
--->
+
 
 >Q. In the Adapter Content graph, are there any adapters. Which one is it and can it cause a problem when performing the downstream analysis?
 
-<!--
+
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_10.png" width="50%"></p>
--->
 
 >Q. In the overall, What are your conclusions about the quality of the sequencing?
 
-<!--<details>
+<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 ```
 Expected graphs, a little per base N content, expected duplication level. Ok!
 ```
-</details><br>-->
+</details><br>
+-->
 
 
 ## QC Filtering (Trimmomatic)
@@ -238,7 +241,10 @@ Look at the queue to check that your job is successfully running. If you would p
 
 Run ``fastqc`` on the newly trimmed files.
 
+
+<!--
 >Q. What do all the flags mean?
+-->
 
 * Run ``multiqc`` with these flags:
 
@@ -249,10 +255,14 @@ Run ``fastqc`` on the newly trimmed files.
 
 Open the report file from the trimmed data ``multiqc_report_Trimmed_data.html`` and answer the following:
 
+
+<!--
 >Q. How many reads were trimmed? 
+
 
 >Q. If you didn't use the Universal Illumina adapter, how would you specify your adapter in the command line above? _Hint: Look in the manual page for Trimmomatic_
 
+-->
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
