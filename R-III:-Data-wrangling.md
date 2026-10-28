@@ -208,7 +208,7 @@ df %>% mutate(across(..., ~replace(., is.na(.), median(., na.rm=TRUE))))
 </details>
 
 
-## Part 2
+## Part 2 (if you have time)
 **E1.** Start by reading in the data. Get to know the data by using the following code
 ```{r}
 df1 <- read_tsv("https://raw.githubusercontent.com/bcfgothenburg/Hands-on/master/Patient_data.txt")
