@@ -72,6 +72,8 @@ Due to limit in time, we will be working with data from chr11 (so some results m
 
 * Run ``TrimGalore!`` as you see fit and check that your approach improved your data quality. _Hint: You can use `multiqc` to gather your results_
 
+**Hint:** If you encounter errors when running Trim Galore, they may be caused by conflicts between loaded modules. Try unloading all modules and loading only Trim Galore Then try running your command again.
+
 
 
 >Q. How does the quality look like, before and after trimming? How many reads were trimmed for both the control and the patient sample? Have a look under the ``FastQC`` html files.
