@@ -207,7 +207,7 @@ To better understand this data, let's make a plot with this information.
    data <- read.table("SAMPLE_NAME.proportions")
  
    # setting name of figure
-   png("SAMPLE_NAME.coverage.png")
+   png("SAMPLE_NAME.coverage.png", type="cairo")
 
    # scatter plot
    plot (data$V2,data$V1,type="l",log="x",ylim=c(0,100),
