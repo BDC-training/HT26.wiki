@@ -136,7 +136,7 @@ Usage: bwa-mem2 mem [options] idxbase in1.fq in2.fq
 
 Since the data was from a targeted approach, let's inspect the on-target coverage plot. ``GATK``'s ``DepthOfCoverage`` can help us in this task. The tool is labeled as being in BETA version however, this tool has been part of GATK since the beginning and works just fine.
 
-* Run the following code for each alignment file:
+* Run the following code for each alignment file (Make sure chr11.exon.bed is in your current directory, or provide its full path.):
    ```sh
    gatk DepthOfCoverage \
       -R /home/courses/NGS/Exome/db/chr11.fa \
