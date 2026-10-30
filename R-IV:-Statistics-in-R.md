@@ -395,12 +395,29 @@ Here we will use the built-in dataset mtcars. The dataset consists of data from 
 
 ## Logistic Regression
 
-In the previous part we had a continuous response variable. Here we will instead consider the binary outcome variable `diabetes`.
+In the previous section, we used linear regression to model a continuous outcome. Here, we will instead consider a **binary outcome**.
 
-For binary outcome we can use logistic regression which can be performed using the `glm()` function in R. The abbrevation *glm* stands for *generalized linear models* and as the name indicates, this function can do many different regressions. You need to specify the `family` argument to tell R which type of data you have. The default is `family="gaussian"` which is the same as a linear regression using `lm()`. To make a logistic regression you need to set `family="binomial"`. Have a look at the help file for `glm()` to see other options for `family`.
+Logistic regression can be performed using the `glm()` function in R. The abbreviation glm stands for _generalized linear model_.
+
+The family argument specifies the distribution and link function used by the model. For logistic regression, we use `family = "binomial"` (with the default logit link). Have a look at the help file for `glm()` to see other options for `family`.
 
 
-1. Now using the built-in dataset mtcars we will perform a logistic regression to evaluate if the fuel consumption (`mpg`) is associated with if a car has automatic or manual transmission. To do this we use the `glm` command with the argument `family="binomial` to perform the logistic regression. Start by piping mtcars to the `glm` function, using `am` as the dependent variable and `mpg` as the independent variable, and pipe it further to the `summary` function to get coefficient estimates and p-values. HINT: `data = .` within the `glm` command tells it to use the data on the left side of the pipe.
+1. We will use the built-in mtcars dataset to investigate whether fuel efficiency (mpg) is associated with transmission type (am).
+
+In this dataset, am is coded as:
+
+* 0 = automatic transmission
+* 1 = manual transmission
+
+    a.     Fit a logistic regression model using `am` as the outcome and `mpg` as the predictor. Use `glm()` with `family = "binomial"`.
+
+    b.     Use `summary()` to examine the coefficient estimates and p-values.
+
+    c.     Calculate the odds ratios by exponentiating the model coefficients using `exp()`.
+
+    d.     Interpret the odds ratio for `mpg`. What does it tell you about the association between fuel efficiency and the odds of manual transmission?
+
+**Hint**: You can pipe mtcars into `glm()` using `data = .`, or provide the dataset directly using `data = mtcars`.
 
 
 
@@ -409,11 +426,14 @@ For binary outcome we can use logistic regression which can be performed using t
   
   
   ```R
-  mtcars %>%
-  glm(am ~ mpg,
-  data = .,
-  family = "binomial") %>%  
-  summary()
+  # Fit logistic regression
+  m_log <- glm(am ~ mpg, data = mtcars, family = "binomial")
+
+  # Examine model results
+  summary(m_log)
+
+  # Calculate odds ratios
+  exp(coef(m_log))
   ```
 </details>
 
