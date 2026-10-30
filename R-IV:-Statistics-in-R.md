@@ -427,13 +427,13 @@ In this dataset, am is coded as:
   
   ```R
   # Fit logistic regression
-  m_log <- glm(am ~ mpg, data = mtcars, family = "binomial")
+  m1_log <- glm(am ~ mpg, data = mtcars, family = "binomial")
 
   # Examine model results
-  summary(m_log)
+  summary(m1_log)
 
   # Calculate odds ratios
-  exp(coef(m_log))
+  exp(coef(m1_log))
   ```
 </details>
 
@@ -456,11 +456,21 @@ In this dataset, am is coded as:
   
   
   ```R
-  mtcars %>%
-  glm(am ~ mpg + wt,
-  data = .,
-  family = "binomial") %>%  
-  summary()
+  # Fit logistic regression with two predictors
+  m2_log <- glm(
+    am ~ mpg + wt,
+    data = mtcars,
+    family = "binomial"
+  )
+
+  # Examine model results
+  summary(m2_log)
+
+  # Odds ratios
+  exp(coef(m2_log))
+
+  # Confidence intervals for odds ratios
+  exp(confint(m2_log))
 
   # mpg is not significant anymore since p > 0.05 (=0.176)
   ```
@@ -481,11 +491,10 @@ The output from the `glm()` function gives effect estimates of log odds. Often i
   
   
   ```R
-  mtcars %>%
-  glm(am ~ mpg + wt,
-  data = .,
-  family = "binomial") %>%  
-  tidy(exponentiate = TRUE, conf.int = TRUE)
+  # Display odds ratios and confidence intervals
+  # using tidy() from the broom package
+  m2_log %>%
+    broom::tidy(exponentiate = TRUE, conf.int = TRUE)
   ```
 </details>
 
@@ -498,19 +507,8 @@ One can use a likelihood ratio test to test if a relatively more complex model i
   
   
   ```R
-  mod0 <- mtcars %>%
-    glm(am ~ mpg,
-    data = .,
-    family = "binomial")
-
-
-  mod1 <- mtcars %>%
-    glm(am ~ mpg + wt,
-    data = .,
-    family = "binomial")
-
-
-  anova(mod0, mod1, test = "LRT")
+  
+  anova(m1_log, m2_log, test = "LRT")
 
   #  p=0.0004089, so inclusion of the variable wt provides a significantly better fit 
   #  to the data compared to the simpler model.
