@@ -579,8 +579,8 @@ Now we need to read the data in R. **<font color="SteelBlue"> In the code below,
 
 ```r
 # Read in data
-A <- read_table("WRITE_THE_NAME_OF_YOUR_AS_2_FILE")  # affected
-U <- read_table("WRITE_THE_NAME_OF_YOUR_AS_ctrl_FILE")  #unaffected or control
+A <- read_tsv("WRITE_THE_NAME_OF_YOUR_AS_2_FILE")  # affected
+U <- read_tsv("WRITE_THE_NAME_OF_YOUR_AS_ctrl_FILE")  #unaffected or control
 ```
 It is important to check at every step if the data we have make sense, so let's display the data:
 
