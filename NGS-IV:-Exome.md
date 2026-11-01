@@ -384,7 +384,7 @@ the most likely genotypes and allele frequency in a population of N samples.
 <br>
 
 ```
-% gatk HaplotypeCaller-R /home/courses/NGS/Exome/db/chr11.fa -I  AS_ctrl.bwa.sort.rg.mkdup.recal.bam -O AS_ctrl.gatk.raw.vcf
+% gatk HaplotypeCaller -R /home/courses/NGS/Exome/db/chr11.fa -I  AS_ctrl.bwa.sort.rg.mkdup.recal.bam -O AS_ctrl.gatk.raw.vcf
 ```
 </details>
 
