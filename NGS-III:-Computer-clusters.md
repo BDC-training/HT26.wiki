@@ -15,7 +15,7 @@ Bioinformatics analyses can take long time (and memory) due to the big amount of
 
 Until now, we have been running our jobs (all the commands for the QC and Mapping practicals) in the ``login node``, as they do not take so many resources. However, this is never advised when you work in a cluster. Remember that a cluster is used by several users at the same time and we have experienced how slow the server can get! So as a best practice **always use the computer nodes**.
 
-* Copy (or make a soft link) of ``/home/courses/Cluster/MySample.bam``
+* Copy (or make a soft link) of ``/home/courses/NGS/Cluster/MySample.bam``
 
 ## Nodes and cores
 
