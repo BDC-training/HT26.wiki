@@ -80,7 +80,7 @@ It depends on what we want to quantify
 
 [featureCounts](https://subread.sourceforge.net/) is another program for counting reads to genomic features such as genes, exons, promoters and genomic bins. It is quicker than other tools and it can generate a matrix on the go, which would be the input to the ``differential expression`` analysis: 
 
-* Create a file named ``counts.sh`` under the ``ex1`` directory
+* Create a file named ``counts.sh`` 
 * Add the following  and modify accordingly
 
 ```sh
