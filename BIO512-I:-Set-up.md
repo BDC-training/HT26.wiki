@@ -111,6 +111,10 @@ To practice how you would prepare a database to be used by mapping algorithms, w
 In the list locate _Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa.gz_ as we want the entire genome. 
 
 * Copy the link to the file and use ``wget`` to download the genome.
+``
+
+_NOTE: if you can't reach the site, use this one instead: https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900500625.2/. Click on 
+``FTP`` and download [GCA_900500625.2_LINF_genomic.fna.gz](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/500/625/GCA_900500625.2_LINF/GCA_900500625.2_LINF_genomic.fna.gz)_
 
 * Unzip the file and then load this module:
 
