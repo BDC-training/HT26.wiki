@@ -140,7 +140,7 @@ for interacting with high-throughput sequencing data, to generate overall statis
 
 </details>
 
-* Create a file named ``stats.sh``. Makek sure to write the results under ``mapping`` so we can gather everythin with ``MulitQC``.
+* Create a file named ``stats.sh``. Make sure to write the results under ``mapping`` so we can gather everythin with ``MulitQC``.
 * Add the following text:
 
 ```sh
