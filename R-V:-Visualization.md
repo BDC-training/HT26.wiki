@@ -37,7 +37,7 @@ what is created by this line of code?
   
   ```R
   PimaIndiansDiabetes2 %>%
-    ggplot(aes(x = glucose, fill = diabetes))
+    ggplot(aes(x = glucose, y = pressure))
 
   # a plotting area appears without any data points
   ```
