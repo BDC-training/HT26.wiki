@@ -253,7 +253,7 @@ Run ``fastqc`` on the newly trimmed files.
    --title Trimmed_data                     
 ```
 
-Open the report file from the trimmed data ``multiqc_report_Trimmed_data.html`` and answer the following:
+Open the report file from the trimmed data ``multiqc_report_Trimmed_data.html`` and inspect the quality.
 
 
 <!--
