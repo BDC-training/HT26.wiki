@@ -9,7 +9,7 @@ _Course: HT26 Bioinformatic for RNA and protein analysis (BIO512)_
 <img src="https://github.com/bcfgothenburg/Admin/blob/main/img/transcriptomics_2.png" width="50%"></p>
 
 ***
-## Sequencing QC (FastQC, MultiQC and Trim Galore)
+## Sequencing QC (FastQC, MultiQC)
 
 We will start by looking at the quality of the sequencing data. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is a program that generates general statistics of sequencing data. Since we have a lot of samples, it is convenient to merge all the reports and stats files. We can achieve this by using [MultiQC](http://multiqc.info/).
 
