@@ -98,7 +98,7 @@ multiqc . --filename multiqc_report_Raw_data --title Raw_data
 
 
 
-* Open the generated htlm report and answer the following questions. _Hint: you can use ``firefox`` in the server or you can download the report to your computer (this is a quicker to navigate the report)_
+* Open the generated htlm report and inspect the file. _Hint: you can use ``firefox`` in the server or you can download the report to your computer (this is a quicker to navigate the report)_
 
 <details>
   <summary><i>Need some help?</i></summary>
